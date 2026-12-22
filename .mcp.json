@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "livby": {
+      "type": "http",
+      "url": "https://mcp.livby.ai/mcp"
+    }
+  }
+}

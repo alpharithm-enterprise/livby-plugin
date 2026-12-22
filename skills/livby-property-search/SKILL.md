@@ -144,7 +144,8 @@ for landmarks with hard post-filters.
 
 ## Reading results
 
-- `success` is true when listings came back.
+- `success` is true when the search ran. Empty `properties` / `property_count: 0`
+  means nothing matched; that is not a failed search.
 - `source` is `"sql"` or `"vector"`.
 - Listings include rent, beds/baths, borough, **neighborhood**, **location_tags**,
   scrubbed text as `sanitized_title` / `sanitized_description`,

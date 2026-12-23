@@ -5,8 +5,8 @@ description: Find available rental listings (places offered by listers) in the L
 
 # Livby property search
 
-Livby collects rental posts from across the web and from direct submissions.
-Posts are cleaned, enriched (rent, bedrooms, dates,
+Livby is a catalog of available rental listings.
+Listings are cleaned, enriched (rent, bedrooms, dates,
 neighborhood, furnished, sublet, short term), and refreshed every evening.
 
 You interpret the person's request into tool arguments. The server does not turn

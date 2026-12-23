@@ -16,7 +16,7 @@
       "interface": {
         "displayName": "Livby",
         "shortDescription": "Find NYC rental listings",
-        "longDescription": "Search available rental listings in Livby's catalog — peer-to-peer rental posts collected from across the web and direct submissions, cleaned and refreshed daily. Use structured filters for place, budget, bedrooms, and amenities, or semantic search for soft intent. Results include rent, size, neighborhood, dates, and key flags. This plugin never returns the contact details of any user, lister, or renter: listing text is scrubbed on the server to remove names, phone numbers, emails, social handles, links, numbered street addresses, and unit numbers. Inquiries go to the Livby team, not the poster. Livby is not a landlord or broker; verify a listing before sending money or personal information.",
+        "longDescription": "Search available rental listings in Livby's catalog that are cleaned and refreshed daily. Use structured filters for place, budget, bedrooms, and amenities, or semantic search for soft intent. Results include rent, size, neighborhood, dates, and key flags. This plugin never returns the contact details of any user, lister, or renter: listing text is scrubbed on the server to remove names, phone numbers, emails, social handles, links, numbered street addresses, and unit numbers. Inquiries go to the Livby team, not the poster. Livby is not a landlord or broker; verify a listing before sending money or personal information.",
         "developerName": "Alpharithm LLC",
         "category": "Other",
         "capabilities": [

@@ -1,8 +1,8 @@
 {
   "name": "livby",
   "displayName": "Livby",
-  "version": "1.0.0",
-  "description": "Search available Livby rental listings by place, budget, and bedrooms.",
+  "version": "1.0.1",
+  "description": "Find sublets, rooms & rentals",
   "author": {
     "name": "Alpharithm LLC",
     "email": "team@livby.ai",
@@ -11,7 +11,7 @@
   "homepage": "https://www.livby.ai",
   "license": "Proprietary",
   "keywords": ["housing", "rentals", "apartments", "nyc", "search"],
-  "icon": "./.claude-plugin/icon.png",
+  "icon": ".claude-plugin/icon.png",
   "documentationUrl": "https://mcp.livby.ai/setup",
   "supportUrl": "https://mcp.livby.ai/support",
   "privacyPolicyUrl": "https://www.livby.ai/privacy",

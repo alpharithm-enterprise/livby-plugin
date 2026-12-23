@@ -11,7 +11,7 @@
   "homepage": "https://www.livby.ai",
   "license": "Proprietary",
   "keywords": ["housing", "rentals", "apartments", "nyc", "search"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://mcp.livby.ai/setup",
   "supportUrl": "https://mcp.livby.ai/support",
   "privacyPolicyUrl": "https://www.livby.ai/privacy",

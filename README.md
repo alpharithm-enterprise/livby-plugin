@@ -1,6 +1,6 @@
 # Livby
 
-Livby searches available rental listings for people using Claude and ChatGPT. The plugin adds the `livby-property-search` skill and connects to Livby's remote MCP server. It does not run a local server and does not read API keys or credentials from the user's machine.
+Livby searches available rental listings for people using Claude and ChatGPT. The plugin adds the `livby-property-search` skill and connects to Livby's remote MCP server. It does not run a local server and requires no local configuration.
 
 ## How it works
 
